@@ -1,8 +1,424 @@
 {
-  "updated": "2026-12-16T23:00:57",
-  "daily_date": "20261215",
+  "updated": "2026-12-17T23:00:56",
+  "daily_date": "20261216",
   "weekly_date": "20261213",
-  "daily": [],
+  "daily": [
+    {
+      "rnum": "1",
+      "rank": "1",
+      "rankInten": "20",
+      "rankOldAndNew": "OLD",
+      "movieCd": "20250808",
+      "movieNm": "어벤져스: 둠스데이",
+      "openDt": "2026-12-16",
+      "salesAmt": "7086125760",
+      "salesShare": "82.5",
+      "salesInten": "7076821760",
+      "salesChange": "76062.1",
+      "salesAcc": "7095429760",
+      "audiCnt": "676512",
+      "audiInten": "675630",
+      "audiChange": "76602",
+      "audiAcc": "677394",
+      "scrnCnt": "2420",
+      "showCnt": "9855",
+      "poster_url": "https://search.pstatic.net/common?type=o&size=304x456&quality=100&direct=true&src=https%3A%2F%2Fs.pstatic.net%2Fmovie.phinf%2F20261216_17%2F1797386815930LNsFs_JPEG%2Fmovie_image.jpg%3Ftype%3Dw640_2",
+      "synopsis": "",
+      "naver_rating": "",
+      "directors": [
+        "안소니 루소",
+        "조 루소"
+      ],
+      "actors": [
+        "로버트 다우니 주니어",
+        "크리스 에반스",
+        "크리스 헴스워스",
+        "페드로 파스칼",
+        "톰 히들스턴"
+      ],
+      "genres": [
+        "액션",
+        "어드벤처",
+        "SF"
+      ],
+      "nations": [
+        "미국"
+      ],
+      "rating": "12세이상관람가",
+      "runtime": "149",
+      "movieNmEn": "Avengers: Doomsday"
+    },
+    {
+      "rnum": "2",
+      "rank": "2",
+      "rankInten": "17",
+      "rankOldAndNew": "OLD",
+      "movieCd": "20262701",
+      "movieNm": "듄: 파트 3",
+      "openDt": "2026-12-16",
+      "salesAmt": "1259674410",
+      "salesShare": "14.7",
+      "salesInten": "1246654410",
+      "salesChange": "9574.9",
+      "salesAcc": "1313818410",
+      "audiCnt": "105247",
+      "audiInten": "104355",
+      "audiChange": "11699",
+      "audiAcc": "108389",
+      "scrnCnt": "973",
+      "showCnt": "3128",
+      "poster_url": "https://search.pstatic.net/common?type=o&size=304x456&quality=100&direct=true&src=https%3A%2F%2Fs.pstatic.net%2Fmovie.phinf%2F20261217_267%2F1797472037267BEd7g_JPEG%2Fmovie_image.jpg%3Ftype%3Dw640_2",
+      "synopsis": "",
+      "naver_rating": "",
+      "directors": [
+        "드니 빌뇌브"
+      ],
+      "actors": [
+        "티모시 샬라메",
+        "젠데이아 콜먼",
+        "제이슨 모모아",
+        "플로렌스 퓨",
+        "레베카 퍼거슨"
+      ],
+      "genres": [
+        "액션"
+      ],
+      "nations": [
+        "미국"
+      ],
+      "rating": "12세이상관람가",
+      "runtime": "150",
+      "movieNmEn": "Dune: Part Three"
+    },
+    {
+      "rnum": "3",
+      "rank": "3",
+      "rankInten": "-2",
+      "rankOldAndNew": "OLD",
+      "movieCd": "20247221",
+      "movieNm": "폭설",
+      "openDt": "2026-11-18",
+      "salesAmt": "44055320",
+      "salesShare": "0.5",
+      "salesInten": "-174760430",
+      "salesChange": "-79.9",
+      "salesAcc": "13243938110",
+      "audiCnt": "4813",
+      "audiInten": "-19677",
+      "audiChange": "-80.3",
+      "audiAcc": "1356325",
+      "scrnCnt": "334",
+      "showCnt": "410",
+      "poster_url": "https://search.pstatic.net/common?type=o&size=304x456&quality=100&direct=true&src=https%3A%2F%2Fs.pstatic.net%2Fmovie.phinf%2F20261118_119%2F1794979332628OGobd_JPEG%2Fmovie_image.jpg%3Ftype%3Dw640_2",
+      "synopsis": "",
+      "naver_rating": "",
+      "directors": [
+        "박선우",
+        "홍의정"
+      ],
+      "actors": [
+        "김윤석",
+        "구교환",
+        "박수영",
+        "노윤서",
+        "곽민규"
+      ],
+      "genres": [
+        "미스터리",
+        "드라마"
+      ],
+      "nations": [
+        "한국"
+      ],
+      "rating": "15세이상관람가",
+      "runtime": "88",
+      "movieNmEn": "White Blast"
+    },
+    {
+      "rnum": "4",
+      "rank": "4",
+      "rankInten": "-2",
+      "rankOldAndNew": "OLD",
+      "movieCd": "20268441",
+      "movieNm": "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스",
+      "openDt": "2026-12-03",
+      "salesAmt": "37734250",
+      "salesShare": "0.4",
+      "salesInten": "-70538800",
+      "salesChange": "-65.1",
+      "salesAcc": "3621494490",
+      "audiCnt": "4180",
+      "audiInten": "-7043",
+      "audiChange": "-62.8",
+      "audiAcc": "369546",
+      "scrnCnt": "291",
+      "showCnt": "345",
+      "poster_url": "https://search.pstatic.net/common?type=o&size=304x456&quality=100&direct=true&src=https%3A%2F%2Fs.pstatic.net%2Fmovie.phinf%2F20261203_221%2F1796283500340ujLWP_JPEG%2Fmovie_image.jpg%3Ftype%3Dw640_2",
+      "synopsis": "",
+      "naver_rating": "",
+      "directors": [
+        "와타나베 마사키"
+      ],
+      "actors": [
+        "박영남",
+        "소연",
+        "김환진",
+        "여민정",
+        "김기흥"
+      ],
+      "genres": [
+        "애니메이션"
+      ],
+      "nations": [
+        "일본"
+      ],
+      "rating": "전체관람가",
+      "runtime": "100",
+      "movieNmEn": "Crayon Shin-chan the Movie: Spooky! My Yokai Vacation"
+    },
+    {
+      "rnum": "5",
+      "rank": "5",
+      "rankInten": "0",
+      "rankOldAndNew": "OLD",
+      "movieCd": "20264608",
+      "movieNm": "헥스: 마녀왕국",
+      "openDt": "2026-11-25",
+      "salesAmt": "26233050",
+      "salesShare": "0.3",
+      "salesInten": "-22146730",
+      "salesChange": "-45.8",
+      "salesAcc": "3243493120",
+      "audiCnt": "3569",
+      "audiInten": "-2763",
+      "audiChange": "-43.6",
+      "audiAcc": "355125",
+      "scrnCnt": "84",
+      "showCnt": "87",
+      "poster_url": "https://search.pstatic.net/common?type=o&size=304x456&quality=100&direct=true&src=https%3A%2F%2Fs.pstatic.net%2Fmovie.phinf%2F20261125_238%2F1795574715379SoXTS_PNG%2Fmovie_image.jpg%3Ftype%3Dw640_2",
+      "synopsis": "",
+      "naver_rating": "",
+      "directors": [
+        "폰 비라선손",
+        "제이슨 핸드",
+        "조시 트리니다드"
+      ],
+      "actors": [
+        "헤일리 스테인펠드",
+        "라시다 존스"
+      ],
+      "genres": [
+        "애니메이션"
+      ],
+      "nations": [
+        "미국"
+      ],
+      "rating": "전체관람가",
+      "runtime": "109",
+      "movieNmEn": "HEXED"
+    },
+    {
+      "rnum": "6",
+      "rank": "6",
+      "rankInten": "-2",
+      "rankOldAndNew": "OLD",
+      "movieCd": "20268451",
+      "movieNm": "유 캔 씨 에브리씽",
+      "openDt": "2026-12-09",
+      "salesAmt": "14831650",
+      "salesShare": "0.2",
+      "salesInten": "-53366700",
+      "salesChange": "-78.3",
+      "salesAcc": "658083820",
+      "audiCnt": "1445",
+      "audiInten": "-5242",
+      "audiChange": "-78.4",
+      "audiAcc": "63123",
+      "scrnCnt": "71",
+      "showCnt": "83",
+      "poster_url": "https://search.pstatic.net/common?type=o&size=304x456&quality=100&direct=true&src=https%3A%2F%2Fs.pstatic.net%2Fmovie.phinf%2F20261203_39%2F1796279065016hL4QH_JPEG%2Fmovie_image.jpg%3Ftype%3Dw640_2",
+      "synopsis": "",
+      "naver_rating": "",
+      "directors": [
+        "네이선 필더",
+        "랜스 오펜하임"
+      ],
+      "actors": [],
+      "genres": [
+        "다큐멘터리"
+      ],
+      "nations": [
+        "미국"
+      ],
+      "rating": "15세이상관람가",
+      "runtime": "174",
+      "movieNmEn": "You Can See Everything"
+    },
+    {
+      "rnum": "7",
+      "rank": "7",
+      "rankInten": "1",
+      "rankOldAndNew": "OLD",
+      "movieCd": "20267848",
+      "movieNm": "아기상어 크리스마스 스페셜: 산타 선발 대회",
+      "openDt": "2026-12-05",
+      "salesAmt": "8496900",
+      "salesShare": "0.1",
+      "salesInten": "-8016800",
+      "salesChange": "-48.5",
+      "salesAcc": "574703050",
+      "audiCnt": "1280",
+      "audiInten": "-1288",
+      "audiChange": "-50.2",
+      "audiAcc": "68189",
+      "scrnCnt": "76",
+      "showCnt": "82",
+      "poster_url": "https://search.pstatic.net/common?type=o&size=304x456&quality=100&direct=true&src=https%3A%2F%2Fs.pstatic.net%2Fmovie.phinf%2F20261110_28%2F17942768724689KQFf_JPEG%2Fmovie_image.jpg%3Ftype%3Dw640_2",
+      "synopsis": "",
+      "naver_rating": "",
+      "directors": [
+        "변희선"
+      ],
+      "actors": [
+        "강은애",
+        "정재헌",
+        "전태열",
+        "이장원",
+        "조경이"
+      ],
+      "genres": [
+        "애니메이션"
+      ],
+      "nations": [
+        "한국"
+      ],
+      "rating": "전체관람가",
+      "runtime": "50",
+      "movieNmEn": ""
+    },
+    {
+      "rnum": "8",
+      "rank": "8",
+      "rankInten": "-2",
+      "rankOldAndNew": "OLD",
+      "movieCd": "20261807",
+      "movieNm": "극장판 치이카와: 인어 섬의 비밀",
+      "openDt": "2026-09-30",
+      "salesAmt": "7568650",
+      "salesShare": "0.1",
+      "salesInten": "-32507700",
+      "salesChange": "-81.1",
+      "salesAcc": "33770046140",
+      "audiCnt": "920",
+      "audiInten": "-3176",
+      "audiChange": "-77.5",
+      "audiAcc": "3300004",
+      "scrnCnt": "64",
+      "showCnt": "67",
+      "poster_url": "https://search.pstatic.net/common?type=o&size=304x456&quality=100&direct=true&src=https%3A%2F%2Fs.pstatic.net%2Fmovie.phinf%2F20260930_220%2F1790759565719kuNpx_JPEG%2Fmovie_image.jpg%3Ftype%3Dw640_2",
+      "synopsis": "",
+      "naver_rating": "",
+      "directors": [
+        "오이카와 케이"
+      ],
+      "actors": [
+        "아오키 하루카",
+        "타나카 마코토",
+        "오자와 아리",
+        "이주은",
+        "손정민"
+      ],
+      "genres": [
+        "애니메이션"
+      ],
+      "nations": [
+        "일본"
+      ],
+      "rating": "전체관람가",
+      "runtime": "98",
+      "movieNmEn": "Chiikawa the Movie: The Secret of the Mermaid Island"
+    },
+    {
+      "rnum": "9",
+      "rank": "9",
+      "rankInten": "1",
+      "rankOldAndNew": "OLD",
+      "movieCd": "20268264",
+      "movieNm": "임영웅ㅣ아임 히어로 더 스타디움 2",
+      "openDt": "2026-11-18",
+      "salesAmt": "19300000",
+      "salesShare": "0.2",
+      "salesInten": "-27063000",
+      "salesChange": "-58.4",
+      "salesAcc": "3720917000",
+      "audiCnt": "772",
+      "audiInten": "-1311",
+      "audiChange": "-62.9",
+      "audiAcc": "140681",
+      "scrnCnt": "20",
+      "showCnt": "22",
+      "poster_url": "",
+      "synopsis": "",
+      "naver_rating": "",
+      "directors": [
+        "송두선",
+        "오윤동"
+      ],
+      "actors": [
+        "임영웅"
+      ],
+      "genres": [
+        "공연"
+      ],
+      "nations": [
+        "한국"
+      ],
+      "rating": "전체관람가",
+      "runtime": "144",
+      "movieNmEn": "LIM YOUNG WOONGㅣIM HERO THE STADIUM 2"
+    },
+    {
+      "rnum": "10",
+      "rank": "10",
+      "rankInten": "-7",
+      "rankOldAndNew": "OLD",
+      "movieCd": "20228313",
+      "movieNm": "오늘 밤, 세계에서 이 사랑이 사라진다 해도",
+      "openDt": "2022-11-30",
+      "salesAmt": "6528850",
+      "salesShare": "0.1",
+      "salesInten": "-61987000",
+      "salesChange": "-90.5",
+      "salesAcc": "13467877129",
+      "audiCnt": "665",
+      "audiInten": "-6120",
+      "audiChange": "-90.2",
+      "audiAcc": "1335957",
+      "scrnCnt": "37",
+      "showCnt": "42",
+      "poster_url": "https://search.pstatic.net/common?type=o&size=304x456&quality=100&direct=true&src=https%3A%2F%2Fs.pstatic.net%2Fmovie.phinf%2F20261130_262%2F1796020923477wJaXj_JPEG%2Fmovie_image.jpg%3Ftype%3Dw640_2",
+      "synopsis": "",
+      "naver_rating": "",
+      "directors": [
+        "미키 타카히로"
+      ],
+      "actors": [
+        "미치에다 슌스케",
+        "후쿠모토 리코",
+        "후루카와 코토네",
+        "마츠모토 호노카"
+      ],
+      "genres": [
+        "멜로/로맨스"
+      ],
+      "nations": [
+        "일본"
+      ],
+      "rating": "12세이상관람가",
+      "runtime": "121",
+      "movieNmEn": "Even If This Love Disappears from the World Tonight"
+    }
+  ],
   "weekly": [
     {
       "rnum": "1",
@@ -12,15 +428,15 @@
       "movieCd": "20247221",
       "movieNm": "폭설",
       "openDt": "2026-11-18",
-      "salesAmt": "2128688870",
+      "salesAmt": "2128698620",
       "salesShare": "21.6",
-      "salesInten": "-623959110",
+      "salesInten": "-623949360",
       "salesChange": "-22.7",
-      "salesAcc": "12808733190",
-      "audiCnt": "222533",
-      "audiInten": "-60089",
+      "salesAcc": "12808742940",
+      "audiCnt": "222534",
+      "audiInten": "-60088",
       "audiChange": "-21.3",
-      "audiAcc": "1308068",
+      "audiAcc": "1308069",
       "scrnCnt": "977",
       "showCnt": "20647",
       "poster_url": "https://search.pstatic.net/common?type=o&size=304x456&quality=100&direct=true&src=https%3A%2F%2Fs.pstatic.net%2Fmovie.phinf%2F20261118_119%2F1794979332628OGobd_JPEG%2Fmovie_image.jpg%3Ftype%3Dw640_2",
@@ -98,15 +514,15 @@
       "movieCd": "20264608",
       "movieNm": "헥스: 마녀왕국",
       "openDt": "2026-11-25",
-      "salesAmt": "608910290",
+      "salesAmt": "608877290",
       "salesShare": "6.2",
-      "salesInten": "-373364920",
+      "salesInten": "-373397920",
       "salesChange": "-38.0",
-      "salesAcc": "3134571430",
-      "audiCnt": "70279",
-      "audiInten": "-37721",
+      "salesAcc": "3134538430",
+      "audiCnt": "70276",
+      "audiInten": "-37724",
       "audiChange": "-34.9",
-      "audiAcc": "340836",
+      "audiAcc": "340833",
       "scrnCnt": "651",
       "showCnt": "5525",
       "poster_url": "https://search.pstatic.net/common?type=o&size=304x456&quality=100&direct=true&src=https%3A%2F%2Fs.pstatic.net%2Fmovie.phinf%2F20261125_238%2F1795574715379SoXTS_PNG%2Fmovie_image.jpg%3Ftype%3Dw640_2",
